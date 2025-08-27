@@ -1,0 +1,33 @@
+# Arquivos de IDEs
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.settings/
+
+# Arquivos de compilação e dependências
+/target/
+/build/
+*.class
+
+# Arquivos de log e temporários
+*.log
+*.tmp
+logs/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos de dados confidenciais ou de ambiente local
+# Geralmente, não versionamos credenciais, chaves de API, etc.
+# Exemplo:
+# src/main/resources/config.properties
+# src/test/resources/test_data.csv
+
+# Diretórios e arquivos específicos de ferramentas de teste
+# Por exemplo, relatórios do Allure
+/allure-results/
